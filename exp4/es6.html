@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>ES6 Features</h2>
+<p id="arrow"></p>
+<p id="callback"></p>
+<p id="promise"></p>
+<p id="async"></p>
+
+<script>
+// 1. Arrow function
+const add = (a, b) => a + b;
+document.getElementById('arrow').innerHTML = 'Arrow function: 2 + 3 = ' + add(2, 3);
+
+// 2. Callback: a function passed to another function
+function greet(name, callback) {
+  callback('Hello ' + name);
+}
+greet('Ravi', (message) => {
+  document.getElementById('callback').innerHTML = 'Callback: ' + message;
+});
+
+// 3. Promise
+const myPromise = new Promise((resolve, reject) => {
+  const marks = 80;
+  if (marks >= 40) resolve('Pass');
+  else reject('Fail');
+});
+myPromise
+  .then((result) => { document.getElementById('promise').innerHTML = 'Promise: ' + result; })
+  .catch((result) => { document.getElementById('promise').innerHTML = 'Promise: ' + result; });
+
+// 4. Async/await
+async function show() {
+  const result = await myPromise;
+  document.getElementById('async').innerHTML = 'Async/await: ' + result;
+}
+show();
+</script>
+</body>
+</html>

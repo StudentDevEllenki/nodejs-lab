@@ -2,14 +2,16 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>Weather Graph</title>
+  <title>Weather Report</title>
+  <link rel="stylesheet" href="style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <script src="app.js"></script>
 </head>
 <body>
-  <h2>Weather Forecast</h2>
+  <h2>Weather Report</h2>
   <input id="city" value="Hyderabad">
-  <button onclick="loadWeather(drawGraph)">Get Weather</button>
-  <canvas id="graph"></canvas>
+  <button onclick="getWeather()">Get Weather</button>
+  <p id="data"></p>
+  <div style="width: 600px"><canvas id="graph"></canvas></div>
+  <script src="app.js"></script>
 </body>
 </html>
