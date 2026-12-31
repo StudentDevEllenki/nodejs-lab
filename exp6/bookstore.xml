@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE bookstore SYSTEM "bookstore.dtd">
+<bookstore>
+  <book>
+    <title>Learning React</title>
+    <author>Mary Jones</author>
+    <price>650</price>
+  </book>
+  <book>
+    <title>Node.js Basics</title>
+    <author>John Smith</author>
+    <price>550</price>
+  </book>
+</bookstore>
