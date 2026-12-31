@@ -1,0 +1,27 @@
+<style>
+  body { font-family: Arial; width: 600px; margin: 30px auto; }
+  input { display: block; width: 100%; padding: 8px; margin: 5px 0 12px; }
+  button, th { background: navy; color: white; padding: 10px; }
+  td { padding: 10px; border: 1px solid #ccc; }
+</style>
+
+<h2>Employee CRUD</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form }}
+  <button>Save</button>
+</form>
+
+<br>
+<table width="100%">
+  <tr><th>ID</th><th>Name</th><th>Email</th><th>Contact</th><th>Actions</th></tr>
+  {% for e in employees %}
+  <tr>
+    <td>{{ e.eid }}</td>
+    <td>{{ e.ename }}</td>
+    <td>{{ e.eemail }}</td>
+    <td>{{ e.econtact }}</td>
+    <td><a href="/edit/{{ e.id }}">Edit</a> <a href="/delete/{{ e.id }}">Delete</a></td>
+  </tr>
+  {% endfor %}
+</table>
