@@ -30,4 +30,4 @@ const server = http.createServer((req, res) => {
   }
 });
 
-server.listen(5000, () => console.log('Open http://localhost:5000'));
+server.listen(4000, () => console.log('Server running on port 4000'));
